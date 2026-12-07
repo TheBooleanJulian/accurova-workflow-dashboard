@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="Accurova Workflow Dashboard: Full-stack project workflow tracker for photography & videography" width="100%"></p>
+
 <div align="center">
 
 # Accurova Workflow Dashboard
@@ -78,7 +80,7 @@ Add six more columns for the dashboard to manage — they're not written by the 
 
 ### Google account setup
 
-The backend authenticates as a real Google account via OAuth, not a service-account key — many Google Workspace orgs now block service-account key creation (`iam.disableServiceAccountKeyCreation`), the same policy the [PhotoVault Tracker](../accurova-photovault-tracker) already works around this way. If you've already set up the tracker's OAuth client, reuse it here instead of creating a new one.
+The backend authenticates as a real Google account via OAuth, not a service-account key — many Google Workspace orgs now block service-account key creation (`iam.disableServiceAccountKeyCreation`), the same policy the [PhotoVault Tracker](https://github.com/TheBooleanJulian/accurova-photovault-tracker) already works around this way. If you've already set up the tracker's OAuth client, reuse it here instead of creating a new one.
 
 1. In [Google Cloud Console](https://console.cloud.google.com/), create (or reuse) a project → enable the **Google Sheets API**.
 2. **APIs & Services → OAuth consent screen** → choose **External** (or **Internal** on a Workspace org) → fill in the required fields → add yourself as a **Test user** if prompted.
@@ -305,11 +307,18 @@ Versioning follows [Semantic Versioning](https://semver.org/) (`MAJOR.MINOR.PATC
 
 ---
 
-## 10 · License
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
+## License
 
 This project is dual licensed.
 
 - **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
 - **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
 
-Built by [@TheBooleanJulian](https://github.com/TheBooleanJulian).
+## Stack
+
+- **Frontend** (`frontend/`): React + Vite, one build serving the public and admin views.
+- **API** (`worker/`): Cloudflare Worker using the Google Sheets REST API with OAuth; the original Express backend stays in `backend/` for local use.
+- **Data**: the Google Sheet your scan script already writes to. No separate database.
+
