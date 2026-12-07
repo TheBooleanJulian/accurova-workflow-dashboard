@@ -307,6 +307,12 @@ Versioning follows [Semantic Versioning](https://semver.org/) (`MAJOR.MINOR.PATC
 
 ---
 
+## Stack
+
+- **Frontend** (`frontend/`): React + Vite, one build serving the public and admin views.
+- **API** (`worker/`): Cloudflare Worker using the Google Sheets REST API with OAuth; the original Express backend stays in `backend/` for local use.
+- **Data**: the Google Sheet your scan script already writes to. No separate database.
+
 <!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
@@ -316,9 +322,4 @@ This project is dual licensed.
 - **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
 <!-- tbj:license:end -->
 
-## Stack
-
-- **Frontend** (`frontend/`): React + Vite, one build serving the public and admin views.
-- **API** (`worker/`): Cloudflare Worker using the Google Sheets REST API with OAuth; the original Express backend stays in `backend/` for local use.
-- **Data**: the Google Sheet your scan script already writes to. No separate database.
-
+Built by [@TheBooleanJulian](https://github.com/TheBooleanJulian).
