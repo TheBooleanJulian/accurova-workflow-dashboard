@@ -6,3 +6,5 @@ dist/
 *.log
 TODO.md
 .wrangler/
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
