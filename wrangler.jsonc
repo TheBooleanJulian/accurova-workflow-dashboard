@@ -16,6 +16,6 @@
     "run_worker_first": ["/api/*", "/healthz"]
   },
   // Cutover: uncomment once the secrets are set (overrides the *.accurova.com wildcard; remove to roll back).
-  // "routes": [{ "pattern": "workflow.accurova.com", "custom_domain": true }],
+  "routes": [{ "pattern": "workflow.accurova.com", "custom_domain": true }],
   "observability": { "enabled": true }
 }
