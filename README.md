@@ -32,7 +32,11 @@ A PC-side script scans shoot folders and writes RAW/processed counts into a Goog
 
 ## Screenshots
 
-_Screenshots coming soon._
+Shown with demo shoots.
+
+![Admin board with shoot cards, status filters and processed ratios](docs/screenshots/admin-board.png)
+
+![Client view with progress bars for that client's shoots](docs/screenshots/client-view.png)
 
 ## Project Structure
 
